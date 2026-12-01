@@ -14,6 +14,9 @@ ESP32-S3-EYE project runs face detection on the camera board itself.
 - Optional OpenCV/MediaPipe face detection using a PC camera
 - Optional on-device face detection on the ESP32-S3-EYE using Espressif ESP-WHO
 - Optional chat through a local Qwen-compatible HTTP server
+- 
+<img width="718" height="782" alt="WhatsApp Image 2026-12-02 at 12 43 53 AM" src="https://github.com/user-attachments/assets/96e5c54c-071c-4afa-86a7-4ab85460bb31" />
+
 
 ## Project layout
 
@@ -38,6 +41,8 @@ ESP32-S3-EYE project runs face detection on the camera board itself.
   ESP32-S3-EYE is a separate camera board and is not a replacement for this
   controller)
 - A Bluetooth microphone or computer microphone
+
+<img width="774" height="744" alt="WhatsApp Image 2026-12-02 at 12 43 52 AM" src="https://github.com/user-attachments/assets/0c944707-606c-4a46-9c93-3ab989c92a7f" />
 
 ### Set up Python
 
